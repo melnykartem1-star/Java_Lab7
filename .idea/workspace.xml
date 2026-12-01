@@ -2,11 +2,15 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="11ae2216-2c7f-481e-b510-1ea7538345a3" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/EasyTask/PrimeBitCounter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/HardTask/CustomClassLoader.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/HardTask/CustomCompilation.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/HardTask/HardTask.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/HardTask/TestModule.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Java_Lab_1.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Java_Lab7.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/EasyTask/EasyTask.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/EasyTask/EasyTask.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/EasyTask/PrimeBitCounter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/EasyTask/PrimeBitCounter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/HardTask/CustomClassLoader.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/HardTask/CustomCompilation.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/HardTask/HardTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/HardTask/TestModule.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -23,6 +27,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "melnykartem1-star"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/melnykartem1-star/Java_Lab1.git",
+    "accountId": "8c602137-d47a-428f-9fce-dd7fad1ddf8f"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1
 }</component>
@@ -33,12 +49,15 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.EasyTask.executor": "Run",
     "Application.HardTask.executor": "Run",
     "Application.Main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "master",
+    "nodejs_package_manager_path": "npm",
     "onboarding.tips.debug.path": "C:/Курсач/Project/Java_Lab_1/src/Main.java",
     "settings.editor.selected.configurable": "preferences.general",
     "vue.rearranger.settings.migration": "true"
@@ -48,6 +67,7 @@
     <attachedChunks>
       <set>
         <option value="bundled-jdk-30f59d01ecdd-cffe25b9f5b3-intellij.indexing.shared.core-IU-253.28294.334" />
+        <option value="bundled-js-predefined-d6986cc7102b-c7e53b3be11b-JavaScript-IU-253.28294.334" />
       </set>
     </attachedChunks>
   </component>
@@ -59,18 +79,11 @@
       <option name="presentableId" value="Default" />
       <updated>1789490164090</updated>
       <workItem from="1789490165731" duration="10000" />
+      <workItem from="1796147738497" duration="2880000" />
     </task>
     <servers />
   </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/EasyTask/EasyTask.java</url>
-          <line>4</line>
-          <option name="timeStamp" value="3" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
 </project>

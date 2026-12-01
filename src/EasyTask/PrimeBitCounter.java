@@ -1,33 +1,21 @@
 package EasyTask;
 
+import java.util.stream.IntStream;
+
 public class PrimeBitCounter {
 
-    private static boolean isPrime(int n) {
-        if (n < 2)
-            return false;
-
-        for (int i = 2; i * i <= n; i++) {
-            if (n % i == 0)
-                return false;
-
-        }
-        return true;
+    private boolean isPrime(int n) {
+        return n >= 2 && IntStream.rangeClosed(2, (int) Math.sqrt(n))
+                .noneMatch(i -> n % i == 0);
     }
 
     public int[] countPrimeBits(int n){
-        int res = 0;
-        int primeNumber = 0;
-        int count;
-        for (int i = 2; i <= n; i++) {
-            if (isPrime(i)) {
-                count = Integer.bitCount(i);
-                if (count >= res){
-                    res = count;
-                    primeNumber = i;
-                }
-            }
-        }
-        return new int[]{res, primeNumber};
+        int primeNumber = IntStream.rangeClosed(2, n)
+                .filter(this::isPrime)
+                .reduce(0, (best, current) ->
+                        Integer.bitCount(current) >= Integer.bitCount(best) ? current : best
+                );
+        return new int[]{Integer.bitCount(primeNumber), primeNumber};
     }
 
 }
